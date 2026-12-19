@@ -45,3 +45,36 @@
 #     for k in range(i+1):
 #         print("#", end="")
 #     print("")
+
+# n = 9
+# for i in range(n):
+#     for j in range(0, i+1):
+#         print("#", end="")
+#     print()    
+
+# outer as a number of rows
+# 2 inner loops to draw every single line (spaces, hashes)
+# space loop start from maximum to minimum and hashes makes the opposite 
+
+# n = 9
+# for i in range(9): # i = 2
+#     # space loop
+#     for j in range(n, i+1, -1): #6
+#         print(" ", end="")
+#     # hashes loop
+#     for k in range(0, i+1): #3
+#         print("#", end="")  
+#     print()
+
+# x = 1000 
+# print(id(x))
+# print(type(x))
+# x =+ 10
+# print(id(x))
+
+# y = "Ahmed"
+# print(type(y))
+# answer = False
+# print(type(answer))
+
+
